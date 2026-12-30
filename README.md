@@ -4,7 +4,7 @@ Organized collection of **trusted, high-star, free/open-source** tools for Blend
 
 ## Quick Navigation
 
-- **[Free & Trusted Add-ons](free-trusted-addons.md)** — Modeling, UV, textures, generators, etc.
+- **[Free & Trusted Add-ons](free-trusted-addons.md)** — Modeling, UV, textures, generators, motion design, etc.
 - **[Antigravity Blender Skills](antigravity-blender-skills.md)** — Skills & MCP specifically useful with Antigravity
 - **[Full Pipeline Skills](full-pipeline-skills.md)** — AI agent skills that can build complete models
 - **[Alternatives](alternatives.md)** — FreeCAD, OpenSCAD, Blockbench, etc.
@@ -14,17 +14,18 @@ Organized collection of **trusted, high-star, free/open-source** tools for Blend
 
 ### For AI Agents (including Antigravity)
 1. [ahujasid/mcp-for-blender](https://github.com/ahujasid/mcp-for-blender) (~42k stars) — Core MCP
-2. [arjun988/blender-skills](https://github.com/arjun988/blender-skills) (~10k) — Full skill pack with Antigravity support
+2. [arjun988/blender-skills](https://github.com/arjun988/blender-skills) (~10k) — Full skill pack with Antigravity support (`--agent antigravity`)
 3. [EL4CTEO/blender-skills](https://github.com/EL4CTEO/blender-skills) (~8k) — Professional workflows
+4. [carlosh7/blender-mcp](https://github.com/carlosh7/blender-mcp) — Most complete MCP (~240 tools), Antigravity-ready
 
 ### Best Free Add-on Directory
 - [agmmnn/awesome-blender](https://github.com/agmmnn/awesome-blender) (~8.2k) — Master curated list
 
-### Most Useful Free Modeling Add-ons
-- LoopTools, Bool Tool, Extra Mesh Objects, Ucupaint, Mio3 UV (all on official Extensions)
+### Most Useful Free Modeling / Texturing Add-ons
+- LoopTools, Bool Tool, Extra Mesh Objects, Ucupaint, Mio3 UV, Dream Textures, Blenda 4D (all free / open-source)
 
 Stars are approximate (late Dec 2026). Always verify and review code.
 
 ---
 
-*Updated with free add-ons catalog and Antigravity-focused skills.*
+*Updated with expanded free add-ons catalog (including Blenda 4D, more generators & UV tools) and additional Antigravity MCP/skill options.*
