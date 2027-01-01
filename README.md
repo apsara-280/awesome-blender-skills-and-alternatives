@@ -5,6 +5,7 @@ Organized collection of **trusted, high-star, free/open-source** tools for Blend
 ## Quick Navigation
 
 - **[Free & Trusted Add-ons](free-trusted-addons.md)** — Modeling, UV, textures, generators, motion design, etc.
+- **[Low-Poly / Triangle Reduction](low-poly-triangle-reduction.md)** — Trusted add-ons for reducing poly count, automatic retopology, and optimizing dense meshes (scans, AI models, sculpts).
 - **[Antigravity Blender Skills](antigravity-blender-skills.md)** — Skills & MCP specifically useful with Antigravity
 - **[Full Pipeline Skills](full-pipeline-skills.md)** — AI agent skills that can build complete models
 - **[Alternatives](alternatives.md)** — FreeCAD, OpenSCAD, Blockbench, etc.
@@ -24,8 +25,12 @@ Organized collection of **trusted, high-star, free/open-source** tools for Blend
 ### Most Useful Free Modeling / Texturing Add-ons
 - LoopTools, Bool Tool, Extra Mesh Objects, Ucupaint, Mio3 UV, Dream Textures, Blenda 4D (all free / open-source)
 
-Stars are approximate (late Dec 2026). Always verify and review code.
+### Low-Poly / Poly Reduction
+- **CurioMesh** — Best free automatic retopology (dense → clean quads)
+- Retopoflow + built-in Decimate / Remesh
+
+Stars are approximate (late Dec 2026 / early 2027). Always verify and review code.
 
 ---
 
-*Updated with expanded free add-ons catalog (including Blenda 4D, more generators & UV tools) and additional Antigravity MCP/skill options.*
+*Updated with low-poly / triangle reduction addons (CurioMesh, optiloops, model optimizer, etc.).*
